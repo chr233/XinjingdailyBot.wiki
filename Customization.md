@@ -1,10 +1,12 @@
-# 自定义
+# 机器人自定义
 
 > 当前部分设置仅能通过修改数据库字段实现, 未来可能会做一些完善
 
 ## 机器人消息自定义
 
 `/start` 与 `/help` 命令返回的内容可以在 `appsettings.json` 中修改, 具体参考 [配置](https://github.com/chr233/XinjingdailyBot/wiki/Configuration.md)
+
+修改完成后需要重启机器人才能生效
 
 ## 稿件标签自定义
 

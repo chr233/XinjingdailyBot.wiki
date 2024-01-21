@@ -1,7 +1,4 @@
 # Xinjingdaily Bot
-
-![XinjingdailyBot](https://socialify.git.ci/chr233/XinjingdailyBot/image?description=1&font=Raleway&forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Auto)
-
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/67ca08867b7a4afda91db3b70bcd303c)](https://www.codacy.com/gh/chr233/XinjingdailyBot/dashboard)
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/chr233/XinjingdailyBot/publish.yml?logo=github)
 [![License](https://img.shields.io/github/license/chr233/XinjingdailyBot?logo=apache)](https://github.com/chr233/XinjingdailyBot/blob/master/license)
@@ -17,8 +14,6 @@
 [![爱发电](https://img.shields.io/badge/爱发电-chr__-ea4aaa.svg?logo=github-sponsors)](https://afdian.net/@chr233)
 
 ## 心惊报 [@xinjingdaily](https://t.me/xinjingdaily) 自主开发的投稿机器人
-
-### 目录在右边
 
 ## 功能特性
 
