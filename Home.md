@@ -1,1 +1,52 @@
-Welcome to the XinjingdailyBot wiki!
+# Xinjingdaily Bot
+
+![XinjingdailyBot](https://socialify.git.ci/chr233/XinjingdailyBot/image?description=1&font=Raleway&forks=1&language=1&name=1&owner=1&pattern=Circuit%20Board&stargazers=1&theme=Auto)
+
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/67ca08867b7a4afda91db3b70bcd303c)](https://www.codacy.com/gh/chr233/XinjingdailyBot/dashboard)
+![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/chr233/XinjingdailyBot/publish.yml?logo=github)
+[![License](https://img.shields.io/github/license/chr233/XinjingdailyBot?logo=apache)](https://github.com/chr233/XinjingdailyBot/blob/master/license)
+
+![GitHub Repo stars](https://img.shields.io/github/stars/chr233/XinjingdailyBot?style=flat&logo=github)
+![GitHub forks](https://img.shields.io/github/forks/chr233/XinjingdailyBot?style=flat&logo=github)
+[![GitHub Download](https://img.shields.io/github/downloads/chr233/XinjingdailyBot/total?logo=github)](https://img.shields.io/github/v/release/chr233/XinjingdailyBot)
+
+[![GitHub Release](https://img.shields.io/github/v/release/chr233/XinjingdailyBot?logo=github)](https://github.com/chr233/XinjingdailyBot/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/chr233/XinjingdailyBot?include_prereleases&label=pre-release&logo=github)](https://github.com/chr233/XinjingdailyBot/releases)
+![GitHub last commit](https://img.shields.io/github/last-commit/chr233/XinjingdailyBot?logo=github)
+
+[![爱发电](https://img.shields.io/badge/爱发电-chr__-ea4aaa.svg?logo=github-sponsors)](https://afdian.net/@chr233)
+
+## 心惊报 [@xinjingdaily](https://t.me/xinjingdaily) 自主开发的投稿机器人
+
+### 目录在右边
+
+## 功能特性
+
+- [x] 支持文字/图片/音频/视频投稿
+- [x] 支持多图投稿
+- [x] 支持匿名投稿
+- [x] 支持直接发布投稿
+- [x] 支持编辑标签
+- [x] 支持过滤标签
+- [x] 简单用户管理
+  - [x] 设置用户组
+  - [x] 封禁/解封
+  - [x] 封禁记录查询
+  - [x] 查看用户投稿统计
+  - [x] 匿名回复
+  - [x] 检索用户
+- [x] 审核超时自动拒绝
+- [x] 投稿数量限制
+- [x] 获取随机稿件
+- [x] 自定义稿件标签
+- [x] 自定义拒绝理由
+- [x] IPC 接口 (使用命令 /token 获取凭据)
+- [x] 实装用户等级系统
+- [ ] 稿件检索
+- [ ] TODO
+
+## 衍生项目
+
+- [PagerMaid xinjingdailybot_ipc 插件](https://github.com/chr233/PagerMaid_Plugins_Pyro/tree/v2/xinjingdailybot_ipc) 使用 PagerMaid 自动转载频道投稿
+
+- [Mars Bot](https://github.com/MicroCBer/MarsBot) 图片/视频查重机器人
